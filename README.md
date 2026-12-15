@@ -21,6 +21,8 @@ Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, Sã
 
 Esta palestra foi realizada em conjunto com meus amigos **Vinicius Moura (Microsoft MVP)** e **Milton Camara (Microsoft MVP)**.
 
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/).
+
 Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)** e ao **Carlos Machel (Microsoft MVP)**, que coordenaram conosco a **trilha Cloud & Developer** e nos deram todo o apoio para que palestrássemos nesta edição do **MVP Conference**.
 
 ---
