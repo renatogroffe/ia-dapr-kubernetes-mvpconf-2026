@@ -11,7 +11,7 @@ Evento: **MVP Conference 2026**
 
 Data: **26/09/2026 (sábado)**
 
-Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Total de participantes: **7 pessoas** 
 
@@ -19,7 +19,7 @@ Site do evento: **https://www.mvpconf.com.br/conf/br/2026**
 
 Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, São Paulo - SP**
 
-Esta palestra foi realizada em conjunto com meus amigos **Bruno Brito (Microsoft MVP, Docker Captain)** e xxxx.
+Esta palestra foi realizada em conjunto com meus amigos **Vinicius Moura (Microsoft MVP)** e **Milton Camara (Microsoft MVP)**.
 
 Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)** e ao **Carlos Machel (Microsoft MVP)**, que coordenaram conosco a **trilha Cloud & Developer** e nos deram todo o apoio para que palestrássemos nesta edição do **MVP Conference**.
 
