@@ -30,3 +30,9 @@ Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)** e ao **Carlos 
 ![Dapr IA 1](img/renato-vinicius-milton-01.jpeg)
 
 ![Dapr IA 2](img/renato-vinicius-milton-09.jpeg)
+
+![Dapr IA 3](img/renato-vinicius-milton-03.jpeg)
+
+![Dapr IA 4](img/renato-vinicius-milton-10.jpeg)
+
+![Dapr IA 5](img/renato-vinicius-milton-07.jpeg)
