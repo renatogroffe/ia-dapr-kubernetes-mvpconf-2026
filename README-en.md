@@ -11,7 +11,7 @@ Event: **MVP Conference 2026**
 
 Date: **September 26, 2026 (Saturday)**
 
-Technologies and topics covered: **Artificial Intelligence, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Solution Architecture, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, JavaScript/Node, Python, Go, Rust...**
+Technologies and topics covered: **Artificial Intelligence, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Solution Architecture, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Java, JavaScript/Node, Python, Go, Rust...**
 
 Total attendees: **7 people**
 
