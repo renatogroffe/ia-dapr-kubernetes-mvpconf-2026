@@ -1,6 +1,15 @@
 # ia-dapr-kubernetes-mvpconf-2026
 Conteúdos da apresentação "Soluções de Inteligência Artificial em Kubernetes com Dapr: da implementação ao deployment!".
 
+
+Saiba mais sobre o projeto Dapr em: **https://dapr.io/**
+
+Diagramas utilizados nos slides: **https://github.com/renatogroffe/dapr-diagramas-2026-09**
+
+Exemplos utilizados durante a apresentação:
+- Aplicação: **https://github.com/renatogroffe/aspnetcore10-dapr-statemanagement-otel-grafana_apicotacoesdolar**
+- Pipeline do Azure DevOps: 
+
 ---
 
 ## Informações sobre o evento
